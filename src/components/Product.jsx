@@ -31,7 +31,7 @@ const Product = ({ product }) => {
       <div className="h-[180px]">
         <img
           src={product.thumbnail}   // ✅ FIX
-         alt="Product Image"
+         alt="product"
          className="h-full w-full"
             />
       </div>
